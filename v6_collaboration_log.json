@@ -1,0 +1,47 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "A simple application to manage personal tasks and track their completion.",
+      "data": {
+        "features": 5,
+        "user_stories": 5,
+        "must_have": [
+          "Task Creation",
+          "Task Listing",
+          "Task Completion Toggle"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "13 endpoints across 5 files",
+      "data": {
+        "endpoints": 13
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture for the Task Manager project is generally sound and aligns well with the product spec and ForgeAI's technical standards. Key",
+      "data": {
+        "critical_issues": 2,
+        "auth_endpoints": 10,
+        "pagination_required": 1
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 79/100",
+      "data": {
+        "total_time": 142.54,
+        "can_export": true
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
